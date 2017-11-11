@@ -6,7 +6,7 @@ There is no pedigree necessary to contribute, all good work is accepted, given i
 
 Only trusted contributors and admins may push changes directly to the repo, all other contributors must first push their changes to their own forks before they can be merged upstream. On Github, forking a project creates an identical copy owned by the forking user. Any project on Github can be forked by pressing the "Fork" button on the project page. Once the forking process completes, you will be presented with the project page for your new fork. While this fork may look identical to the main project, it is actually your own personal copy and as such you have full rights to make any and all changes you please. It is in this fork that you can submit the changes that you would like to make to CQUI.
 
-Now that you have your own fork to work with, use the clone link from the fork's project page to create a local copy! Just commit your changes to the fork until you're ready to submit them. Note: While some basic Git knowledge is expected of contributors, there's nothing wrong with learning as you go. For those new to using Git, you may want to use a graphical tool like SourceTree to help smooth out the process
+Now that you have your own fork to work with, use the clone link from the fork's project page to create a local copy! Just commit your changes to the fork until you're ready to submit them. Note: While some basic Git knowledge is expected of contributors, there's nothing wrong with learning as you go. For those new to using Git, you may want to use a graphical tool like [SourceTree](https://www.sourcetreeapp.com/)to help smooth out the process
 
 # Civ VI modding: the crash course
 
@@ -30,11 +30,11 @@ This is a lot to digest, so don't feel discouraged if you're feeling a bit confu
 
 ### Once you're satisfied with your changes, it's time to submit them! But first a few guidelines:
 
-PRs should have a single purpose. A given PR should be dedicated to tackling a single problem. Avoid bundling multiple new additions or features into a single PR when possible, especially when they do not have much to do with one another. This rule applies less to bugfix PRs: so long as the PR is specifically for bugfixes, the bugs in question do not need to be directly related.
-Each individual commit should have a purpose. Mistakes are unavoidable, it's true, but make the best possible use of existing tools, like the --ammend flag, to avoid creating pointless clutter in your fork. PRs that fail to keep a clean history risk being squashed like so.
-Test your changes thoroughly! There is a review process before PRs are merged, which includes testing, but bugs can and do slip through. As the committer, you are the first line of defense in combating bugs. If that's not enough incentive, a bug-free PR will always get merged faster than one with outstanding issues. Vetting bugs before submitting a PR is an excellent way to expedite the merging process!
-DO NOT reuse PR branches. Please make sure that you're working from a fresh base whenever you're preparing a new PR, failure to do so may require you to cancel your PR and rebase the changes before they can be merged
-There is an overarching style guideline. Any commits that fail to adhere to the guidelines will need to be revised before they can be accepted into the main repo!
+* PRs should have a single purpose. A given PR should be dedicated to tackling a single problem. Avoid bundling multiple new additions or features into a single PR when possible, especially when they do not have much to do with one another. This rule applies less to bugfix PRs: so long as the PR is specifically for bugfixes, the bugs in question do not need to be directly related.
+* Each individual commit should have a purpose. Mistakes are unavoidable, it's true, but make the best possible use of existing tools, like the --ammend flag, to avoid creating pointless clutter in your fork. PRs that fail to keep a clean history risk being squashed like so.
+* Test your changes thoroughly! There is a review process before PRs are merged, which includes testing, but bugs can and do slip through. As the committer, you are the first line of defense in combating bugs. If that's not enough incentive, a bug-free PR will always get merged faster than one with outstanding issues. Vetting bugs before submitting a PR is an excellent way to expedite the merging process!
+* DO NOT reuse PR branches. Please make sure that you're working from a fresh base whenever you're preparing a new PR, failure to do so may require you to cancel your PR and rebase the changes before they can be merged
+* There is an overarching style guideline. Any commits that fail to adhere to the guidelines will need to be revised before they can be accepted into the main repo!
 
 # Submitting a pull request
 
