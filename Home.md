@@ -1,4 +1,4 @@
-# Forword
+## Forword
 
 There is no pedigree necessary to contribute, all good work is accepted, given it falls under the scope of the project and is well written/commented. No special permission is required to submit a PR for review, and all accepted work is given the proper and fair credit it deserves. I wish you the best of luck in your modding adventures and cannot wait to see what you may contribute
 
@@ -8,7 +8,7 @@ Only trusted contributors and admins may push changes directly to the repo, all 
 
 Now that you have your own fork to work with, use the clone link from the fork's project page to create a local copy! Just commit your changes to the fork until you're ready to submit them. Note: While some basic Git knowledge is expected of contributors, there's nothing wrong with learning as you go. For those new to using Git, you may want to use a graphical tool like SourceTree to help smooth out the process
 
-Civ VI modding: the crash course
+### Civ VI modding: the crash course
 
 You'll want to familiarize yourself with the way the .lua and .xml files are constructed. The .lua files are written in Lua, a barebones scripting language. Lua lacks much beyond basic control structures and is largely a function-oriented language without much support for object-like constructs; most interactions are precipitated through an event firing/handling system instead. The .xml files are just XML, even if you haven't worked with markup before it should be relatively easy to understand.
 
