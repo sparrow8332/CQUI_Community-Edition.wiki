@@ -1,8 +1,8 @@
-## Forword
+### Forword
 
 There is no pedigree necessary to contribute, all good work is accepted, given it falls under the scope of the project and is well written/commented. No special permission is required to submit a PR for review, and all accepted work is given the proper and fair credit it deserves. I wish you the best of luck in your modding adventures and cannot wait to see what you may contribute
 
-## Creating a fork
+### Creating a fork
 
 Only trusted contributors and admins may push changes directly to the repo, all other contributors must first push their changes to their own forks before they can be merged upstream. On Github, forking a project creates an identical copy owned by the forking user. Any project on Github can be forked by pressing the "Fork" button on the project page. Once the forking process completes, you will be presented with the project page for your new fork. While this fork may look identical to the main project, it is actually your own personal copy and as such you have full rights to make any and all changes you please. It is in this fork that you can submit the changes that you would like to make to CQUI.
 
@@ -26,9 +26,9 @@ On a final note: Civ VI will hotload changes made to any currently loaded mods a
 
 This is a lot to digest, so don't feel discouraged if you're feeling a bit confused! You do not need a complete theoretical understanding of the Civ VI internals to start modding, this is definitely the kind of thing that comes together in time. The best way to get better at Civ VI modding is complete immersion, so do not feel shy about diving in right away and seeing what you can already do. If you'd like a place to start, consider visiting the issue tracker. It's always populated with new feature requests and bug reports to try your hand at!
 
-Things to consider before submitting a pull request
+### Things to consider before submitting a pull request
 
-Once you're satisfied with your changes, it's time to submit them! But first a few guidelines:
+# Once you're satisfied with your changes, it's time to submit them! But first a few guidelines:
 
 PRs should have a single purpose. A given PR should be dedicated to tackling a single problem. Avoid bundling multiple new additions or features into a single PR when possible, especially when they do not have much to do with one another. This rule applies less to bugfix PRs: so long as the PR is specifically for bugfixes, the bugs in question do not need to be directly related.
 Each individual commit should have a purpose. Mistakes are unavoidable, it's true, but make the best possible use of existing tools, like the --ammend flag, to avoid creating pointless clutter in your fork. PRs that fail to keep a clean history risk being squashed like so.
