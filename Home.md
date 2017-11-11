@@ -1,9 +1,8 @@
-Foreword
+###Forword
 
 There is no pedigree necessary to contribute, all good work is accepted, given it falls under the scope of the project and is well written/commented. No special permission is required to submit a PR for review, and all accepted work is given the proper and fair credit it deserves. I wish you the best of luck in your modding adventures and cannot wait to see what you may contribute
 
-— chaorace
-Creating a fork
+##Creating a fork
 
 Only trusted contributors and admins may push changes directly to the repo, all other contributors must first push their changes to their own forks before they can be merged upstream. On Github, forking a project creates an identical copy owned by the forking user. Any project on Github can be forked by pressing the "Fork" button on the project page. Once the forking process completes, you will be presented with the project page for your new fork. While this fork may look identical to the main project, it is actually your own personal copy and as such you have full rights to make any and all changes you please. It is in this fork that you can submit the changes that you would like to make to CQUI.
 
